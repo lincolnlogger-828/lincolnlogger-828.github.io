@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lincolnlogger.pebbletostar",
+      "sha256_cert_fingerprints": [
+        "D9:82:05:5A:41:FC:48:3C:0E:4D:F9:DA:64:37:FF:CF:14:D4:5E:3A:A1:63:FC:E2:B1:E6:F5:7A:0E:21:B3:74"
+      ]
+    }
+  }
+]
