@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Pebble to Star",
+  "short_name": "Pebble to Star",
+  "description": "Start as a pebble in space. Absorb smaller rocks, dodge bigger ones, and grow into a star.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0c0a2a",
+  "theme_color": "#0c0a2a",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/1-start.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Start screen" },
+    { "src": "screenshots/2-planets.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Growing into a planet" }
+  ]
+}
